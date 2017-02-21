@@ -9,5 +9,5 @@ Welcome to the SS17_AdvancedProgramming wiki!
 * Event Handling
 * Network Programming
 * Java Applets
-
+* Java Database Connectivity
 
